@@ -1,0 +1,6 @@
+{
+  "name": "Coliseum Academia",
+  "description": "Website institucional premium, moderno e altamente interativo para a Coliseum Academia em Itapetininga-SP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
